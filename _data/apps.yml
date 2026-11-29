@@ -9,6 +9,20 @@
 # category はアプリのカテゴリ (App Store のカテゴリ名に合わせる)。一覧の「カテゴリ」に表示する。
 # languages はアプリ内で選べる言語。一覧の「対応言語」に、この順で表示する。
 
+- name: Sidefolio
+  icon: /assets/icons/sidefolio.png
+  slug: sidefolio
+  kind: iOS アプリ
+  category: ファイナンス
+  languages: [日本語]
+  store:
+  summary: フリマ・アプリ課金・Stripe・広告など、副業の売上から経費を引いた利益と、確定申告のラインまでをひと目で見るアプリ。
+  links:
+    - label: 紹介・サポート
+      url: /sidefolio/
+    - label: プライバシーポリシー
+      url: /sidefolio/privacy/
+
 - name: ArchGym
   icon: /assets/icons/archgym.png
   slug: archgym
