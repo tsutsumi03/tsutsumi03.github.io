@@ -15,7 +15,8 @@
   kind: iOS アプリ
   category: ファイナンス
   languages: [日本語]
-  store:
+  released: 2026-12-01
+  store: https://apps.apple.com/jp/app/sidefolio-%E5%89%AF%E6%A5%AD%E3%81%AE%E5%A3%B2%E4%B8%8A%E3%81%A8%E5%88%A9%E7%9B%8A%E7%AE%A1%E7%90%86/id6840629927
   summary: フリマ・アプリ課金・Stripe・広告など、副業の売上から経費を引いた利益と、確定申告のラインまでをひと目で見るアプリ。
   links:
     - label: 紹介・サポート
