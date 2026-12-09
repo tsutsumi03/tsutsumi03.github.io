@@ -9,6 +9,20 @@
 # category はアプリのカテゴリ (App Store のカテゴリ名に合わせる)。一覧の「カテゴリ」に表示する。
 # languages はアプリ内で選べる言語。一覧の「対応言語」に、この順で表示する。
 
+- name: NetVirus
+  icon: /assets/icons/netvirus.png
+  slug: netvirus
+  kind: iOS アプリ
+  category: ゲーム
+  languages: [日本語, English]
+  store:
+  summary: 架空の街に潜むハッカーになり、自作のウイルスで街のネットワークを止める戦略シミュレーションゲーム。
+  links:
+    - label: 紹介・サポート
+      url: /netvirus/
+    - label: プライバシーポリシー
+      url: /netvirus/privacy/
+
 - name: Sidefolio
   icon: /assets/icons/sidefolio.png
   slug: sidefolio
