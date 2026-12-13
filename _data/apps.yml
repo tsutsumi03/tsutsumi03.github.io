@@ -15,7 +15,8 @@
   kind: iOS アプリ
   category: ゲーム
   languages: [日本語, English]
-  store:
+  released: 2026-12-13
+  store: https://apps.apple.com/jp/app/netvirus-%E8%A1%97%E3%82%92%E6%AD%A2%E3%82%81%E3%82%8B%E3%83%8F%E3%83%83%E3%82%AB%E3%83%BC/id6846088436
   summary: 架空の街に潜むハッカーになり、自作のウイルスで街のネットワークを止める戦略シミュレーションゲーム。
   links:
     - label: 紹介・サポート
