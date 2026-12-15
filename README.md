@@ -3,6 +3,11 @@
 アプリの紹介・プライバシーポリシー・サポート窓口の公開ページです。
 Public pages (about, privacy policy, and support) for my apps.
 
+## Himekuri Kanji
+
+- About and support: https://tsutsumi03.github.io/himekuri/
+- Privacy Policy: https://tsutsumi03.github.io/himekuri/privacy/
+
 ## NetVirus
 
 - 紹介・サポート / About and support: https://tsutsumi03.github.io/netvirus/

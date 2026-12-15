@@ -9,6 +9,20 @@
 # category はアプリのカテゴリ (App Store のカテゴリ名に合わせる)。一覧の「カテゴリ」に表示する。
 # languages はアプリ内で選べる言語。一覧の「対応言語」に、この順で表示する。
 
+- name: Himekuri Kanji
+  icon: /assets/icons/himekuri.png
+  slug: himekuri
+  kind: iOS アプリ
+  category: 教育
+  languages: [English]
+  store:
+  summary: ロック画面のウィジェットで毎日 3 字ずつ、かな・漢字を覚える海外の日本語学習者向けのアプリ。クイズと手書きの練習つき。
+  links:
+    - label: About and support
+      url: /himekuri/
+    - label: Privacy Policy
+      url: /himekuri/privacy/
+
 - name: NetVirus
   icon: /assets/icons/netvirus.png
   slug: netvirus
