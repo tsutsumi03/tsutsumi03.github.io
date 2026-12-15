@@ -17,6 +17,7 @@ Himekuri Kanji is a daily kanji calendar for your iPhone. Like a Japanese tear-o
 - Common words for each kanji
 - Want more? Tap "Learn more" to add the next three characters as many times as you like
 - Browse every character in your level and search by meaning or reading (including romaji)
+- An optional daily reminder with the number of reviews due
 
 Everything runs on your iPhone. No account is needed.
 
@@ -42,6 +43,9 @@ Turn up the volume. The readings play even when your iPhone is in silent mode. T
 
 ### Where are my records stored?
 Your level, the characters you've learned and your quiz history are stored only on your iPhone, and shared with the app's widgets on the same device. Nothing is sent to the developer.
+
+### How do I turn reminders on or off?
+In the app, go to Settings > Reminder and turn "Daily Reminder" on or off, and choose the time. No reminder is sent on days you've already finished today's 3 steps. If reminders don't arrive, check that notifications are allowed for Himekuri in the Settings app > Notifications.
 
 ### Can I move my records to a new iPhone?
 Yes. Restore your iPhone backup on the new iPhone. Deleting the app deletes all records on the device.
