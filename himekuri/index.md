@@ -18,6 +18,7 @@ Himekuri Kanji is a daily kanji calendar for your iPhone. Like a Japanese tear-o
 - Want more? Tap "Learn more" to add the next three characters as many times as you like
 - Browse every character in your level and search by meaning or reading (including romaji)
 - An optional daily reminder with the number of reviews due
+- Hiragana, katakana and Beginner kanji are free. Himekuri Pro unlocks the Elementary, Intermediate and Advanced levels
 
 Everything runs on your iPhone. No account is needed.
 
@@ -46,6 +47,15 @@ Your level, the characters you've learned and your quiz history are stored only 
 
 ### How do I turn reminders on or off?
 In the app, go to Settings > Reminder and turn "Daily Reminder" on or off, and choose the time. No reminder is sent on days you've already finished today's 3 steps. If reminders don't arrive, check that notifications are allowed for Himekuri in the Settings app > Notifications.
+
+### What does Himekuri Pro include?
+Pro unlocks the Elementary (≈N4), Intermediate (≈N3–N2) and Advanced (≈N1) levels, with the same widget, quiz, handwriting and reviews. Hiragana, katakana and Beginner kanji stay free. Pro is available yearly (with a 1-week free trial for new subscribers), monthly, or as a one-time Lifetime purchase. Prices are shown in the app and may vary by country.
+
+### How do I cancel or restore Pro?
+Subscriptions renew automatically until you cancel. To cancel, open the Settings app > your name > Subscriptions, or tap "Manage Subscription" in the app's Settings, at least 24 hours before the end of the current period. To get Pro back on a new iPhone or after reinstalling, tap "Restore Purchases" in the app's Settings with the same Apple Account. For refunds, use [Apple's refund page](https://reportaproblem.apple.com/).
+
+### What happens if my Pro subscription ends?
+Your progress is kept. If you're studying a Pro level, new pages pause until you renew, and you can switch to a free level at any time.
 
 ### Can I move my records to a new iPhone?
 Yes. Restore your iPhone backup on the new iPhone. Deleting the app deletes all records on the device.
