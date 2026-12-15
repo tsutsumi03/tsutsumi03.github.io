@@ -26,13 +26,14 @@ The following is stored **only on your iPhone**. It is not sent to the developer
 - Your level and the characters you have learned
 - Each day's set of characters and the days you studied (shown as the stamp calendar and streak)
 - Your quiz history, used to schedule reviews
-- Settings such as the theme
+- Settings such as the theme, and whether daily reminders are on and at what time
 
 This information is shared with the App's widgets on the same device so they can display it. It is included in your iPhone backup if you back up your device. Deleting the App deletes all of it from the device.
 
 ## Device features
 - **Handwriting**: The strokes you write are checked on your device and are not saved or sent anywhere.
 - **Speech**: Readings are spoken by the Japanese voice built into iOS. The audio is created on your device.
+- **Reminders**: If you turn on the daily reminder, the App asks for permission to send notifications. Reminders are local notifications scheduled on your device by the App (for example, how many characters are due for review). They do not use a server, and nothing is sent to the developer. You can turn them off in the App's Settings or in the iPhone Settings app.
 
 ## Communication with outside services
 The App works entirely offline. The dictionary and stroke order data are bundled with the App. Tapping "Contact Us", "Support" or "Privacy Policy" in Settings opens the page in your browser.
@@ -44,7 +45,7 @@ What you enter in the [contact form](https://docs.google.com/forms/d/e/1FAIpQLSf
 Because the App does not collect personal information, it does not provide any to third parties.
 
 ## Changes
-If this policy changes, this page will be updated along with the "Last updated" date. If features that handle information differently, such as in-app purchases, ads, iCloud sync or notifications, are added, how the information is handled will be explained on this page beforehand.
+If this policy changes, this page will be updated along with the "Last updated" date. If features that handle information differently, such as in-app purchases, ads or iCloud sync, are added, how the information is handled will be explained on this page beforehand.
 
 ## Developer and contact
 - Developer: Takuro Tsutsumi
