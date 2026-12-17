@@ -15,7 +15,8 @@
   kind: iOS アプリ
   category: 教育
   languages: [English]
-  store:
+  released: 2026-12-18
+  store: https://apps.apple.com/us/app/himekuri-kanji/id6847640570
   summary: ロック画面のウィジェットで毎日 3 字ずつ、かな・漢字を覚える海外の日本語学習者向けのアプリ。クイズと手書きの練習つき。
   links:
     - label: About and support
