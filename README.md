@@ -3,6 +3,11 @@
 アプリの紹介・プライバシーポリシー・サポート窓口の公開ページです。
 Public pages (about, privacy policy, and support) for my apps.
 
+## やめ活通帳
+
+- 紹介・サポート: https://tsutsumi03.github.io/yamekatsu/
+- プライバシーポリシー: https://tsutsumi03.github.io/yamekatsu/privacy/
+
 ## Himekuri Kanji
 
 - About and support: https://tsutsumi03.github.io/himekuri/
