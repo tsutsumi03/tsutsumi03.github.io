@@ -7,74 +7,83 @@ title: "tsutsumi's products"
 {%- assign kinds = 'Web サービス|iOS アプリ' | split: '|' %}
 
 <section class="hero">
-  <p>個人で開発している Web サービスと iOS アプリの一覧です。各アプリの紹介・サポート窓口・プライバシーポリシーを掲載しています。</p>
-  <nav class="kind-nav" aria-label="種別">
-    {%- for kind in kinds %}
-    {%- assign items = site.data.apps | where: 'kind', kind %}
-    <a href="#kind-{{ forloop.index }}">{{ kind }}<span class="kind-count">{{ items.size }}</span></a>
-    {%- endfor %}
-  </nav>
+  <div class="wrap">
+    <div class="hero-text">
+      <h1>{{ site.title }}</h1>
+      <p>個人で開発している Web サービスと iOS アプリの一覧です。各アプリの紹介・サポート窓口・プライバシーポリシーを掲載しています。</p>
+      <nav class="kind-nav" aria-label="種別">
+        {%- for kind in kinds %}
+        {%- assign items = site.data.apps | where: 'kind', kind %}
+        <a href="#kind-{{ forloop.index }}">{{ kind }} <b>{{ items.size }}</b></a>
+        {%- endfor %}
+      </nav>
+    </div>
+    <div class="shelf">
+      <img class="shelf-me" src="{{ '/assets/icons/favicon.png' | relative_url }}" alt="" width="256" height="256">
+      {%- for app in site.data.apps %}
+      {%- if app.slug %}{% assign home = '/' | append: app.slug | append: '/' | relative_url %}{% else %}{% assign home = app.site %}{% endif %}
+      <a href="{{ home }}" aria-label="{{ app.name }}" title="{{ app.name }}">
+        {%- if app.icon %}<img class="app-icon" src="{{ app.icon | relative_url }}" alt="" width="96" height="96">{% else %}<span class="app-icon app-icon-placeholder" aria-hidden="true">?</span>{% endif -%}
+      </a>
+      {%- endfor %}
+    </div>
+  </div>
 </section>
 
 {%- for kind in kinds %}
 {%- assign items = site.data.apps | where: 'kind', kind %}
-<h2 class="section-title" id="kind-{{ forloop.index }}">{{ kind }}<span class="kind-count">{{ items.size }}</span></h2>
-<ul class="app-grid">
+<h2 class="section-title wrap" id="kind-{{ forloop.index }}">{{ kind }}</h2>
+<ul class="tiles">
   {%- for app in items %}
   {%- if app.slug %}{% assign home = '/' | append: app.slug | append: '/' | relative_url %}{% else %}{% assign home = app.site %}{% endif %}
-  <li>
-    <div class="app-card">
-      <div class="app-card-head">
+  <li class="tile{% if forloop.first %} tile-wide{% endif %}" style="--tint:{{ app.tint }};--ink:{{ app.ink }}">
+    <div class="tile-text">
+      <h3>
         {%- if app.icon %}
         <img class="app-icon" src="{{ app.icon | relative_url }}" alt="" width="56" height="56" loading="lazy">
         {%- else %}
         <span class="app-icon app-icon-placeholder" aria-hidden="true">?</span>
         {%- endif %}
-        <div>
-          <h3><a href="{{ home }}">{{ app.name }}</a></h3>
-          {%- if app.reading %}<div class="app-reading">{{ app.reading }}</div>{% endif %}
-        </div>
-      </div>
+        <a href="{{ home }}">{{ app.name }}</a>
+        {%- if app.reading %} <span class="app-reading">{{ app.reading }}</span>{% endif %}
+      </h3>
       <p class="app-summary">{{ app.summary }}</p>
       <dl class="app-meta">
         {%- if app.category %}
-        <div>
-          <dt>カテゴリ</dt>
-          <dd>{{ app.category }}</dd>
-        </div>
+        <div><dt>カテゴリ</dt><dd>{{ app.category }}</dd></div>
         {%- endif %}
         {%- if app.languages %}
-        <div>
-          <dt>対応言語</dt>
-          <dd>{{ app.languages | join: " / " }}</dd>
-        </div>
+        <div><dt>対応言語</dt><dd>{{ app.languages | join: " / " }}</dd></div>
         {%- endif %}
-        <div>
-          <dt>リリース</dt>
-          <dd>{% if app.released %}{{ app.released | date: "%Y年%-m月%-d日" }}{% else %}<span class="app-soon">近日公開予定</span>{% endif %}</dd>
-        </div>
+        <div><dt>リリース</dt><dd>{% if app.released %}{{ app.released | date: "%Y年%-m月%-d日" }}{% else %}近日公開予定{% endif %}</dd></div>
       </dl>
       <div class="app-actions">
         {%- if app.site %}
-        <a class="button button-primary" href="{{ app.site }}">サイトを開く</a>
+        <a class="button" href="{{ app.site }}">サイトを開く</a>
         {%- elsif app.store and app.store != '' %}
-        <a class="button button-primary" href="{{ app.store }}">App Store で見る</a>
+        <a class="button" href="{{ app.store }}">App Store で見る</a>
         {%- else %}
         <span class="badge">App Store で近日公開予定</span>
         {%- endif %}
         <div class="app-links">
-          {%- for link in app.links %}
-          <a class="button" href="{% if link.url contains '://' %}{{ link.url }}{% else %}{{ link.url | relative_url }}{% endif %}">{{ link.label }}</a>
-          {%- endfor %}
+        {%- for link in app.links %}
+        <a class="text-link" href="{% if link.url contains '://' %}{{ link.url }}{% else %}{{ link.url | relative_url }}{% endif %}">{{ link.label }}</a>
+        {%- endfor %}
         </div>
       </div>
     </div>
+    {%- if app.slug %}
+    {% include phones.html key=app.slug alts=app.shots %}
+    {%- elsif app.shots %}
+    {%- assign shot_key = app.name | downcase %}
+    <div class="browser"><img src="{{ '/assets/shots/' | append: shot_key | append: '-1.webp' | relative_url }}" alt="{{ app.shots[0] | escape }}" width="1600" height="1013" loading="lazy"></div>
+    {%- endif %}
   </li>
   {%- endfor %}
 </ul>
 {%- endfor %}
 
-<section class="about-en">
-  <h2 class="section-title">English</h2>
+<section class="about-en wrap" lang="en">
+  <h2>English</h2>
   <p>Web services and iOS apps I develop independently. Each app page has an overview, a support contact, and its privacy policy.</p>
 </section>
