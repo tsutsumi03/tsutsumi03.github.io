@@ -4,7 +4,7 @@ title: Carmio
 lang: en
 shots_key: carmio-en
 shots:
-  - Garage with a photo of your car
+  - Garage with a 3D car
   - Garage in the neon theme
   - Review of fuel economy and spending
 description: An iOS app to log fuel, drives and maintenance in a few taps, and enjoy your car with widgets, themes and share cards.
@@ -16,6 +16,7 @@ description: An iOS app to log fuel, drives and maintenance in a few taps, and e
 
 Carmio is a car diary that lets you log fuel-ups, drives and maintenance in a few taps. Show off your car with a cut-out photo in the garage and on widgets, and make it yours with themes.
 
+- No photo? A 3D car stands in for yours (6 body styles, in the color you choose)
 - Log a fuel-up by entering the total. Fuel economy is calculated automatically from full fill-ups
 - Start and end a drive with one tap from a Home Screen widget or Siri
 - See when oil, tires, wipers and more are due with a "health" bar, and get a reminder when it's time
