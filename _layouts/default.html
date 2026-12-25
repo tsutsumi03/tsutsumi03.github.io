@@ -1,59 +1,116 @@
+{%- comment -%} URL の最初のフォルダ名から、どのアプリのページかを調べる {%- endcomment -%}
+{%- assign slug = page.url | split: '/' | where_exp: 'part', 'part != ""' | first -%}
+{%- assign app = nil -%}
+{%- if slug -%}{%- assign app = site.data.apps | where: 'slug', slug | first -%}{%- endif -%}
+{%- assign lang = page.lang | default: site.lang | default: 'ja' -%}
+{%- assign is_policy = false -%}
+{%- if page.url contains '/privacy' -%}{%- assign is_policy = true -%}{%- endif -%}
+{%- comment -%} 英語版のフォルダ (carmio/en/) があるアプリは、英語版どうしでリンクする {%- endcomment -%}
+{%- assign app_url = '/' | append: slug | append: '/' -%}
+{%- if app -%}{%- assign policy_url = app.links[1].url -%}{%- endif -%}
+{%- if page.url contains '/en/' -%}
+  {%- assign app_url = app_url | append: 'en/' -%}
+  {%- assign policy_url = app_url | append: 'privacy/' -%}
+{%- endif -%}
+{%- if lang == 'en' -%}
+  {%- assign t_home = 'Home' -%}{%- assign t_policy = 'Privacy Policy' -%}{%- assign t_store = 'View on the App Store' -%}{%- assign t_soon = 'Coming soon to the App Store' -%}{%- assign t_crumb = 'Breadcrumb' -%}
+{%- else -%}
+  {%- assign t_home = 'トップ' -%}{%- assign t_policy = 'プライバシーポリシー' -%}{%- assign t_store = 'App Store で見る' -%}{%- assign t_soon = 'App Store で近日公開予定' -%}{%- assign t_crumb = 'パンくずリスト' -%}
+{%- endif -%}
+{%- assign body = content -%}
+{%- if app and is_policy == false -%}
+  {%- comment -%} アプリ名の h1 は上の帯に出すので、本文からは外す。id は帯の h1 に引き継ぐ {%- endcomment -%}
+  {%- assign first_heading = content | split: '</h1>' | first | append: '</h1>' -%}
+  {%- assign heading_id = first_heading | split: 'id="' | last | split: '"' | first -%}
+  {%- assign body = content | remove_first: first_heading -%}
+{%- endif -%}
 <!doctype html>
-<html lang="{{ page.lang | default: site.lang | default: 'ja' }}">
+<html lang="{{ lang }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
+  {%- if app %}
+  <meta name="theme-color" content="{{ app.tint }}">
+  {%- endif %}
   <link rel="icon" href="{{ '/assets/icons/favicon.png' | relative_url }}">
   {% seo %}
-  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 </head>
 <body>
-  {%- comment -%} URL の最初のフォルダ名から、どのアプリのページかを調べる {%- endcomment -%}
-  {%- assign slug = page.url | split: '/' | where_exp: 'part', 'part != ""' | first -%}
-  {%- assign app = nil -%}
-  {%- if slug -%}{%- assign app = site.data.apps | where: 'slug', slug | first -%}{%- endif -%}
-  {%- assign app_url = '/' | append: slug | append: '/' -%}
-
-  <header class="site-header">
-    <div class="wrap">
-      <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+  <div class="masthead"{% if app %} style="--tint:{{ app.tint }};--ink:{{ app.ink }}"{% endif %}>
+    <header class="site-header wrap">
+      <a class="site-title" href="{{ '/' | relative_url }}"><img src="{{ '/assets/icons/favicon.png' | relative_url }}" alt="" width="32" height="32">{{ site.title }}</a>
       {%- if site.x_url %}
       <a class="site-social" href="{{ site.x_url }}" aria-label="X (旧 Twitter)">
         <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
         <span>@{{ site.twitter.username }}</span>
       </a>
       {%- endif %}
-    </div>
-  </header>
+    </header>
 
-  <main class="wrap">
     {%- if app %}
-    <div class="page-bar">
-      <nav class="breadcrumb" aria-label="パンくずリスト">
-        <a href="{{ '/' | relative_url }}">トップ</a>
-        <span aria-hidden="true">/</span>
-        {%- if page.url == app_url %}
-        <span aria-current="page">{{ app.name }}</span>
-        {%- else %}
-        <a href="{{ app_url | relative_url }}">{{ app.name }}</a>
-        <span aria-hidden="true">/</span>
-        <span aria-current="page">プライバシーポリシー</span>
-        {%- endif %}
-      </nav>
-      {%- if page.url == app_url %}
-      {%- if app.store and app.store != '' %}
-      <a class="button button-primary" href="{{ app.store }}">App Store で見る</a>
+    <nav class="breadcrumb wrap" aria-label="{{ t_crumb }}">
+      <a href="{{ '/' | relative_url }}">{{ t_home }}</a>
+      <span aria-hidden="true">/</span>
+      {%- if is_policy %}
+      <a href="{{ app_url | relative_url }}">{{ app.name }}</a>
+      <span aria-hidden="true">/</span>
+      <span aria-current="page">{{ t_policy }}</span>
       {%- else %}
-      <span class="badge">App Store で近日公開予定</span>
+      <span aria-current="page">{{ app.name }}</span>
       {%- endif %}
-      {%- endif %}
-    </div>
+    </nav>
     {%- endif %}
 
-    <article class="content{% if page.url == '/' %} content-home{% endif %}">
-      {{ content }}
+    {%- if app and is_policy == false %}
+    <div class="app-hero wrap">
+      <div class="app-hero-text">
+        {%- if app.icon %}
+        <img class="app-icon" src="{{ app.icon | relative_url }}" alt="" width="88" height="88">
+        {%- endif %}
+        <h1 id="{{ heading_id }}">{{ app.name }}{% if app.reading and lang != 'en' %} <span class="app-reading">{{ app.reading }}</span>{% endif %}</h1>
+        <p>{% if lang == 'en' %}{{ page.description }}{% else %}{{ app.summary }}{% endif %}</p>
+        <div class="app-actions">
+          {%- if app.store and app.store != '' %}
+          <a class="button" href="{{ app.store }}">{{ t_store }}</a>
+          {%- else %}
+          <span class="badge">{{ t_soon }}</span>
+          {%- endif %}
+          <a class="text-link" href="{{ policy_url | relative_url }}">{{ t_policy }}</a>
+        </div>
+      </div>
+      {%- assign shots_key = page.shots_key | default: app.slug -%}
+      {%- assign shots = page.shots | default: app.shots -%}
+      {% include phones.html key=shots_key alts=shots eager=true %}
+    </div>
+    {%- endif %}
+  </div>
+
+  {%- if app %}
+  <main class="wrap">
+    <article class="content{% unless is_policy %} content-app{% endunless %}">
+      {{ body }}
     </article>
   </main>
+
+  <nav class="more" aria-label="{% if lang == 'en' %}Other apps{% else %}ほかのプロダクト{% endif %}">
+    <div class="wrap">
+      <h2>{% if lang == 'en' %}Other apps{% else %}ほかのプロダクト{% endif %}</h2>
+      <ul>
+        {%- for other in site.data.apps %}
+        {%- if other.slug != app.slug %}
+        {%- if other.slug %}{% assign other_url = '/' | append: other.slug | append: '/' | relative_url %}{% else %}{% assign other_url = other.site %}{% endif %}
+        <li><a href="{{ other_url }}">{% if other.icon %}<img class="app-icon" src="{{ other.icon | relative_url }}" alt="" width="64" height="64" loading="lazy">{% else %}<span class="app-icon app-icon-placeholder" aria-hidden="true">?</span>{% endif %}<span>{{ other.name }}</span></a></li>
+        {%- endif %}
+        {%- endfor %}
+      </ul>
+    </div>
+  </nav>
+  {%- else %}
+  <main>
+    {{ content }}
+  </main>
+  {%- endif %}
 </body>
 </html>

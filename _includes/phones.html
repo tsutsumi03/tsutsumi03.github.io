@@ -1,0 +1,6 @@
+{%- comment -%} 端末に入れた画面。key: ファイル名の頭、alts: 説明の配列、eager: すぐ読み込むか {%- endcomment -%}
+<div class="phones">
+  {%- for alt in include.alts %}
+  <div class="phone"><img src="{{ '/assets/shots/' | append: include.key | append: '-' | append: forloop.index | append: '.webp' | relative_url }}" alt="{{ alt | escape }}" width="640" height="1024"{% unless include.eager %} loading="lazy"{% endunless %}></div>
+  {%- endfor %}
+</div>
