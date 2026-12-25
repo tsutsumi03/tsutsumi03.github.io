@@ -7,11 +7,20 @@
 # 並びは新しい順 (未公開のアプリは一番新しい扱いで先頭)。同じ種別の中でもこの順に並ぶ。
 # released は公開日 (YYYY-MM-DD)。公開済みのものだけ入れると、一覧に表示される。
 # category はアプリのカテゴリ (App Store のカテゴリ名に合わせる)。一覧の「カテゴリ」に表示する。
+# tint はそのアプリの地の色、ink はその上に載せる文字の色。コントラスト比 4.5 以上にする。
+# shots は画面画像の説明 (代替テキスト)。画像は assets/shots/<slug>-1.webp から順に、640×1024 で置く。
+#   1 枚目が中央・一覧に出る。slug が空のもの (Web サービス) は、名前を小文字にしたものをファイル名に使う。
 # languages はアプリ内で選べる言語。一覧の「対応言語」に、この順で表示する。
 
 - name: やめ活通帳
   icon: /assets/icons/yamekatsu.png
   slug: yamekatsu
+  tint: "#14564c"
+  ink: "#fbf3dd"
+  shots:
+    - "禁煙の通帳。続いた日数と、毎日の記帳"
+    - "浮いたお金の合計と、通帳の一覧"
+    - "我慢できたときに押す「我慢印」"
   kind: iOS アプリ
   languages: [日本語]
   store:
@@ -25,6 +34,12 @@
 - name: Himekuri Kanji
   icon: /assets/icons/himekuri.png
   slug: himekuri
+  tint: "#f3e8d3"
+  ink: "#231a14"
+  shots:
+    - "Today's three steps and an 18-day streak"
+    - "Today's three kanji with readings"
+    - "Writing a kanji stroke by stroke"
   kind: iOS アプリ
   category: 教育
   languages: [English]
@@ -40,6 +55,12 @@
 - name: NetVirus
   icon: /assets/icons/netvirus.png
   slug: netvirus
+  tint: "#04161e"
+  ink: "#d9f6ff"
+  shots:
+    - "街のネットワークに広がっていくウイルスの地図"
+    - "タイトル画面"
+    - "最初の隠れ家を選ぶ画面"
   kind: iOS アプリ
   category: ゲーム
   languages: [日本語, English]
@@ -55,6 +76,12 @@
 - name: Sidefolio
   icon: /assets/icons/sidefolio.png
   slug: sidefolio
+  tint: "#f5f1e4"
+  ink: "#0b5135"
+  shots:
+    - "今月の利益と売上のグラフ"
+    - "年間のレポート"
+    - "売上を記録する画面"
   kind: iOS アプリ
   category: ファイナンス
   languages: [日本語]
@@ -70,6 +97,12 @@
 - name: ArchGym
   icon: /assets/icons/archgym.png
   slug: archgym
+  tint: "#101d3f"
+  ink: "#ffffff"
+  shots:
+    - "構成図の空いたところにサービスを置く問題"
+    - "コースの一覧"
+    - "学習の記録"
   kind: iOS アプリ
   category: 教育
   languages: [日本語, English]
@@ -85,6 +118,12 @@
 - name: Carmio
   icon: /assets/icons/carmio.png
   slug: carmio
+  tint: "#c43f0c"
+  ink: "#ffffff"
+  shots:
+    - "愛車を飾ったガレージ"
+    - "ネオンのテーマのガレージ"
+    - "燃費と費用の振り返り"
   kind: iOS アプリ
   category: ライフスタイル
   languages: [日本語, English]
@@ -100,6 +139,10 @@
 - name: Kodrill
   icon: /assets/icons/kodrill.png
   slug:
+  tint: "#1d64bd"
+  ink: "#ffffff"
+  shots:
+    - "Kodrill のトップページ。Java の問題をその場で試せる"
   kind: Web サービス
   category: 教育
   languages: [日本語]
@@ -115,6 +158,12 @@
 - name: Invoa
   icon: /assets/icons/invoa.png
   slug: invoa
+  tint: "#24448f"
+  ink: "#ffffff"
+  shots:
+    - "請求書の編集と PDF のプレビュー"
+    - "書類の一覧"
+    - "ロゴと印影の設定"
   kind: iOS アプリ
   category: ビジネス
   languages: [日本語]
@@ -131,6 +180,12 @@
   icon: /assets/icons/numcage.png
   reading: ナンケージ
   slug: numcage
+  tint: "#e6dcc6"
+  ink: "#173f3a"
+  shots:
+    - "5×5 のパズルを解いている盤面"
+    - "ホーム画面"
+    - "記録のカレンダー"
   kind: iOS アプリ
   category: ゲーム
   languages: [日本語, English]
@@ -146,6 +201,12 @@
 - name: GitGym
   icon: /assets/icons/gitgym.png
   slug: gitgym
+  tint: "#4a43d1"
+  ink: "#ffffff"
+  shots:
+    - "ブランチのマージを練習するステージ"
+    - "ステージの一覧"
+    - "コマンドの結果を当てるクイズ"
   kind: iOS アプリ
   category: 教育
   languages: [日本語, English]
@@ -161,6 +222,12 @@
 - name: マネビュー
   icon: /assets/icons/maneview.png
   slug: maneview
+  tint: "#bfe8d6"
+  ink: "#08402f"
+  shots:
+    - "90 歳までの資産の推移"
+    - "住宅ローンの計算"
+    - "保存した計算が並ぶホーム"
   kind: iOS アプリ
   category: ファイナンス
   languages: [日本語]
@@ -176,6 +243,12 @@
 - name: LOG//TRACE
   icon: /assets/icons/log-trace.png
   slug: log-trace
+  tint: "#2bcfe8"
+  ink: "#04191f"
+  shots:
+    - "ログから攻撃の痕跡を絞り込む画面"
+    - "事件の一覧"
+    - "事件の依頼内容"
   kind: iOS アプリ
   category: ゲーム
   languages: [日本語, English]
@@ -191,6 +264,12 @@
 - name: まちぬり
   icon: /assets/icons/machinuri.png
   slug: machinuri
+  tint: "#07697f"
+  ink: "#ffffff"
+  shots:
+    - "立体の日本地図に、訪れた市区町村を塗った画面"
+    - "訪れた市区町村を記録する画面"
+    - "蒔絵のテーマの日本地図"
   kind: iOS アプリ
   category: 旅行
   languages: [日本語]
@@ -207,6 +286,12 @@
   icon: /assets/icons/pitalgo.png
   reading: ピタルゴ
   slug: pitalgo
+  tint: "#f6b625"
+  ink: "#17265c"
+  shots:
+    - "バブルソートが 1 行ずつ動く画面"
+    - "パズルの一覧"
+    - "最短経路のグラフを追う画面"
   kind: iOS アプリ
   category: 教育
   languages: [日本語]

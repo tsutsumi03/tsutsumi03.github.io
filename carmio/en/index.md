@@ -2,6 +2,11 @@
 layout: default
 title: Carmio
 lang: en
+shots_key: carmio-en
+shots:
+  - Garage with a photo of your car
+  - Garage in the neon theme
+  - Review of fuel economy and spending
 description: An iOS app to log fuel, drives and maintenance in a few taps, and enjoy your car with widgets, themes and share cards.
 ---
 
