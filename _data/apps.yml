@@ -9,6 +9,19 @@
 # category はアプリのカテゴリ (App Store のカテゴリ名に合わせる)。一覧の「カテゴリ」に表示する。
 # languages はアプリ内で選べる言語。一覧の「対応言語」に、この順で表示する。
 
+- name: やめ活通帳
+  icon: /assets/icons/yamekatsu.png
+  slug: yamekatsu
+  kind: iOS アプリ
+  languages: [日本語]
+  store:
+  summary: 禁煙・禁酒・ギャンブル断ちなど、やめてからの日数と浮いたお金を、通帳に記帳するように残していくアプリ。
+  links:
+    - label: 紹介・サポート
+      url: /yamekatsu/
+    - label: プライバシーポリシー
+      url: /yamekatsu/privacy/
+
 - name: Himekuri Kanji
   icon: /assets/icons/himekuri.png
   slug: himekuri
