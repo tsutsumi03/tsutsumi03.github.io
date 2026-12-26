@@ -59,7 +59,7 @@ title: "tsutsumi's products"
         {%- assign store = site.data.store[app.store] %}
         {%- assign released = app.released | date: "%Y-%m-%d" %}
         {%- if store and store.updated > released %}
-        <div><dt>最終更新</dt><dd>{{ store.updated | date: "%Y年%-m月%-d日" }} <span class="app-version">({{ store.version }})</span></dd></div>
+        <div><dt>最終更新</dt><dd>{{ store.updated | date: "%Y年%-m月%-d日" }} <span class="app-version">v{{ store.version }}</span></dd></div>
         {%- endif %}
       </dl>
       <div class="app-actions">
