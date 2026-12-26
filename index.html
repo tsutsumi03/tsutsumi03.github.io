@@ -56,6 +56,11 @@ title: "tsutsumi's products"
         <div><dt>対応言語</dt><dd>{{ app.languages | join: " / " }}</dd></div>
         {%- endif %}
         <div><dt>リリース</dt><dd>{% if app.released %}{{ app.released | date: "%Y年%-m月%-d日" }}{% else %}近日公開予定{% endif %}</dd></div>
+        {%- assign store = site.data.store[app.store] %}
+        {%- assign released = app.released | date: "%Y-%m-%d" %}
+        {%- if store and store.updated > released %}
+        <div><dt>最終更新</dt><dd>{{ store.updated | date: "%Y年%-m月%-d日" }} <span class="app-version">({{ store.version }})</span></dd></div>
+        {%- endif %}
       </dl>
       <div class="app-actions">
         {%- if app.site %}

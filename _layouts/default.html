@@ -79,6 +79,11 @@
           {%- endif %}
           <a class="text-link" href="{{ policy_url | relative_url }}">{{ t_policy }}</a>
         </div>
+        {%- assign store = site.data.store[app.store] %}
+        {%- assign released = app.released | date: "%Y-%m-%d" %}
+        {%- if store and store.updated > released %}
+        <p class="app-updated">{% if lang == 'en' %}Last updated {{ store.updated | date: "%b %-d, %Y" }}{% else %}最終更新 {{ store.updated | date: "%Y年%-m月%-d日" }}{% endif %} ({{ store.version }})</p>
+        {%- endif %}
       </div>
       {%- assign shots_key = page.shots_key | default: app.slug -%}
       {%- assign shots = page.shots | default: app.shots -%}
