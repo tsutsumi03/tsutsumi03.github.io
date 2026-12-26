@@ -178,6 +178,8 @@ h1, h2, h3 { text-wrap: balance; word-break: auto-phrase; }
 
 .app-hero p { margin: 0 0 26px; font-size: 17px; max-width: 34em; }
 
+.app-hero .app-updated { margin: 18px 0 0; font-size: 14px; }
+
 /* 中央に 1 枚目、左右の奥に 2・3 枚目 */
 /* 枠の高さを画像より低くして、3 台とも下端が帯の外で切れるようにする */
 .app-hero .phones, .tile-wide .phones { align-self: end; aspect-ratio: 100 / 59; min-height: 0; margin-top: 16px; }
@@ -393,6 +395,8 @@ h1, h2, h3 { text-wrap: balance; word-break: auto-phrase; }
 .app-meta dt { flex: none; width: 4.4em; }
 
 .app-meta dd { margin: 0; font-weight: 600; }
+
+.app-version { font-weight: 400; white-space: nowrap; }
 
 /* 高さは画像側でそろえ、画面は下で切り落とす */
 .tile:not(.tile-wide) .phones { height: 330px; margin-top: auto; }
