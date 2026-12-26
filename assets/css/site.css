@@ -396,7 +396,17 @@ h1, h2, h3 { text-wrap: balance; word-break: auto-phrase; }
 
 .app-meta dd { margin: 0; font-weight: 600; }
 
-.app-version { font-weight: 400; white-space: nowrap; }
+.app-version {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 0 8px;
+  border: 1px solid currentColor;
+  border-radius: 99px;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 18px;
+  white-space: nowrap;
+}
 
 /* 高さは画像側でそろえ、画面は下で切り落とす */
 .tile:not(.tile-wide) .phones { height: 330px; margin-top: auto; }
