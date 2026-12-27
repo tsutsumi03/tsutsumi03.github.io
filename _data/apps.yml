@@ -15,6 +15,7 @@
 # languages はアプリ内で選べる言語。一覧の「対応言語」に、この順で表示する。
 
 - name: Quiet Hoops
+  icon: /assets/icons/quiet-hoops.png
   slug: quiet-hoops
   tint: "#1c2350"
   ink: "#ffe3c9"
