@@ -3,6 +3,11 @@
 アプリの紹介・プライバシーポリシー・サポート窓口の公開ページです。
 Public pages (about, privacy policy, and support) for my apps.
 
+## Quiet Hoops
+
+- 紹介・サポート / About and support: https://tsutsumi03.github.io/quiet-hoops/ (English: https://tsutsumi03.github.io/quiet-hoops/en/)
+- プライバシーポリシー / Privacy Policy: https://tsutsumi03.github.io/quiet-hoops/privacy/ (English: https://tsutsumi03.github.io/quiet-hoops/en/privacy/)
+
 ## やめ活通帳
 
 - 紹介・サポート: https://tsutsumi03.github.io/yamekatsu/
