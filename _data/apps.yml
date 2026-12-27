@@ -14,6 +14,25 @@
 #   1 枚目が中央・一覧に出る。slug が空のもの (Web サービス) は、名前を小文字にしたものをファイル名に使う。
 # languages はアプリ内で選べる言語。一覧の「対応言語」に、この順で表示する。
 
+- name: Quiet Hoops
+  slug: quiet-hoops
+  tint: "#1c2350"
+  ink: "#ffe3c9"
+  shots:
+    - "夜の寺のコート。続けて決めると石灯籠がともる"
+    - "夕暮れの公園のコート"
+    - "ボールを選ぶ画面"
+  kind: iOS アプリ
+  category: ゲーム
+  languages: [日本語, English]
+  store:
+  summary: シュートを打つだけの、静かな 3D バスケゲーム。制限時間もミッションもなし。続けて決めると、コートの景色が変わっていく。
+  links:
+    - label: 紹介・サポート
+      url: /quiet-hoops/
+    - label: プライバシーポリシー
+      url: /quiet-hoops/privacy/
+
 - name: やめ活通帳
   icon: /assets/icons/yamekatsu.png
   slug: yamekatsu
