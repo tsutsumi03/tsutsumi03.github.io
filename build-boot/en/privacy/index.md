@@ -17,7 +17,7 @@ This is an English translation of the [Japanese privacy policy](../../privacy/).
 ## Information stored on your device
 The following is stored **on your device**. The App does not send it to the developer or to ad providers. Deleting the App deletes this information.
 
-- Your progress (money, stars, glossary, tools, repair records, and any job or repair in progress)
+- Your progress (money, stars, glossary, tools, repair records, and any job in progress)
 - Settings (sound effects, music, vibration and language), and whether the how-to-play guide and review prompts have been shown
 - Whether you own the Full Version
 
