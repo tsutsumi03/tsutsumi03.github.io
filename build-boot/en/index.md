@@ -36,7 +36,7 @@ No. The first jobs are simple builds with only a few parts, and you can look up 
 If you are in the middle of a job or a repair, that is the puzzle. Check whether the fans spin and which light on the board it stopped at, then look for the cause.
 
 ### I see ads
-Ads are shown at the bottom of screens such as the workshop so the game can be free. They never appear while you are building or repairing, and they are not shown once you purchase the Full Version. See the [Privacy Policy](privacy/) for how ads are handled.
+Ads are shown at the bottom of screens such as the workshop, and occasionally after you finish a job or repair, so the game can be free. They never appear while you are building or repairing, and they are not shown once you purchase the Full Version. See the [Privacy Policy](privacy/) for how ads are handled.
 
 ### The Full Version isn't working, or I have a new device
 Open Settings > Full version and tap "Restore purchase". If you use the same Apple Account you purchased with, it unlocks at no extra cost.
