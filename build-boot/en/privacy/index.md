@@ -8,7 +8,7 @@ lang: en
 
 [日本語](../../privacy/)
 
-Last updated: December 27, 2026
+Last updated: December 28, 2026
 
 Build & Boot ("the App") is a game about building and fixing PCs in a small workshop. The developer does not collect personal information such as your name or email address through the App, and no account is required. However, to offer the App for free it shows ads, and Google may collect information to deliver them (see "Ads" below). Ads are not shown once you purchase the Full Version.
 
@@ -24,7 +24,7 @@ The following is stored **on your device**. The App does not send it to the deve
 In addition, Google's ad software may store information on your device, such as your consent choices for ads.
 
 ## Ads
-If you have not purchased the Full Version, the App uses Google AdMob to show banner ads. To deliver ads, measure their performance and prevent fraud, Google may collect the following.
+If you have not purchased the Full Version, the App uses Google AdMob to show ads (banners at the bottom of the screen and occasional full-screen ads). To deliver ads, measure their performance and prevent fraud, Google may collect the following.
 
 - Identifiers for your device or the App, such as the advertising identifier (IDFA, only if you allow tracking)
 - Your IP address and the approximate location estimated from it
