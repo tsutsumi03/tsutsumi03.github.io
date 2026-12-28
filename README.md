@@ -3,6 +3,11 @@
 アプリの紹介・プライバシーポリシー・サポート窓口の公開ページです。
 Public pages (about, privacy policy, and support) for my apps.
 
+## たねまき日記
+
+- 紹介・サポート: https://tsutsumi03.github.io/tanemaki-nikki/
+- プライバシーポリシー: https://tsutsumi03.github.io/tanemaki-nikki/privacy/
+
 ## Build & Boot
 
 - 紹介・サポート / About and support: https://tsutsumi03.github.io/build-boot/ (English: https://tsutsumi03.github.io/build-boot/en/)

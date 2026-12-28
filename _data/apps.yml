@@ -14,6 +14,22 @@
 #   1 枚目が中央・一覧に出る。slug が空のもの (Web サービス) は、名前を小文字にしたものをファイル名に使う。
 # languages はアプリ内で選べる言語。一覧の「対応言語」に、この順で表示する。
 
+- name: たねまき日記
+  icon: /assets/icons/tanemaki-nikki.png
+  slug: tanemaki-nikki
+  tint: "#5b3a1e"
+  ink: "#fff3d6"
+  kind: iOS アプリ
+  category: ライフスタイル
+  languages: [日本語]
+  store:
+  summary: 家庭菜園の畑をマス目で写して、水やり・肥料・収穫を記録するアプリ。今日どこに水をやるかが、畑の絵を見るだけで分かる。
+  links:
+    - label: 紹介・サポート
+      url: /tanemaki-nikki/
+    - label: プライバシーポリシー
+      url: /tanemaki-nikki/privacy/
+
 - name: Build & Boot
   icon: /assets/icons/build-boot.png
   slug: build-boot
