@@ -19,6 +19,10 @@
   slug: tanemaki-nikki
   tint: "#5b3a1e"
   ink: "#fff3d6"
+  shots:
+    - "マス目の畑。育った野菜と、水やりが必要なマスの印"
+    - "きろくの画面。水やりや収穫をした日が並ぶカレンダー"
+    - "トマトのマスを開いて、水やりや収穫を記録する画面"
   kind: iOS アプリ
   category: ライフスタイル
   languages: [日本語]
