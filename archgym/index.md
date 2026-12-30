@@ -60,7 +60,7 @@ Use "Settings → Reset progress" to clear the records of all questions.
 Use "Settings → Language" to switch between 日本語 and English. By default the app follows your device language.
 
 #### Can I see fewer ads?
-The app is free thanks to ad revenue. Ads appear only at the bottom of the Home, Records, and Dictionary screens, and after you finish all the questions in a course. They never appear while you are solving a question.
+The app is free thanks to ad revenue. Ads appear only at the bottom of the Home, Progress, and Glossary screens, and after you finish all the questions in a course. They never appear while you are solving a question.
 
 #### I found a mistake in a question or explanation
 Cloud service prices and limits change often. If you find a mistake or something out of date, please tell us through the [contact form](https://docs.google.com/forms/d/e/1FAIpQLSc22x2enknxeM5Jtw5ZwzP-NOTq3x87pMYfP2HOKilnM8x-eg/viewform), including the title of the question.
