@@ -161,11 +161,11 @@
 - name: ArchGym
   icon: /assets/icons/archgym.png
   slug: archgym
-  tint: "#101d3f"
+  tint: "#14244a"
   ink: "#ffffff"
   shots:
     - "構成図の空いたところにサービスを置く問題"
-    - "コースの一覧"
+    - "次の問題の構成図を見せるホーム"
     - "学習の記録"
   kind: iOS アプリ
   category: 教育
