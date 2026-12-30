@@ -5,7 +5,7 @@ title: NumCage (ナンケージ)
 
 # NumCage (ナンケージ)
 
-ブロックの合計になるように、数字を入れていく足し算パズルです。
+ブロックの合計になるように、数字を入れていく数字パズルです。
 A number puzzle: fill the grid so that each block adds up to its small number.
 
 - [プライバシーポリシー / Privacy Policy](privacy/)
@@ -17,7 +17,7 @@ A number puzzle: fill the grid so that each block adds up to its small number.
 - どの行にも、どの列にも、同じ数字は 1 回だけです
 - 同じ色でつながったブロックの数字を足すと、左上の小さな数字になります
 
-答えは必ず 1 つに決まります。毎日 1 問の「今日の問題」、100 ステージ、好きな大きさと難しさを選べるフリープレイがあります。インターネットに接続していなくても遊べます (広告を除く)。アカウント登録は不要です。
+答えは必ず 1 つに決まります。毎日 1 問の「今日の問題」、100 ステージ、好きな大きさと難しさを選べるフリープレイがあります。フリープレイでは、掛け算や、＋ − × が混ざる「ミックス」でも遊べます。インターネットに接続していなくても遊べます (広告を除く)。アカウント登録は不要です。
 
 ## よくある質問
 
@@ -43,9 +43,9 @@ A number puzzle: fill the grid so that each block adds up to its small number.
 
 ## English
 
-**NumCage** is an addition-only number puzzle. Fill the grid (4×4 up to 7×7) so that no number repeats in any row or column, and the numbers in each block of connected same-colored cells add up to the small number in its top-left corner. Every puzzle has exactly one solution.
+**NumCage** is a number logic puzzle. Fill the grid (4×4 up to 7×7) so that no number repeats in any row or column, and the numbers in each block of connected same-colored cells add up to the small number in its top-left corner. Every puzzle has exactly one solution.
 
-- A daily puzzle (the same for everyone, switching at midnight in Japan time), 100 stages, and free play with your choice of size and difficulty
+- A daily puzzle (the same for everyone, switching at midnight in Japan time), 100 stages, and free play with your choice of size and difficulty, including Multiply and Mix (+, −, ×) modes
 - Works offline (except for ads). No account needed
 - Your records and in-progress puzzles are stored only on your device. Deleting the app deletes them. You can erase records from Settings → Reset records
 - The app is free and shows banner ads, interstitial ads (after every third cleared puzzle) and rewarded video ads (for hints). If a rewarded ad cannot be loaded, up to 3 hints per day are free
