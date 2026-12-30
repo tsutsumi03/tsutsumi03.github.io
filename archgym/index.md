@@ -41,7 +41,7 @@ title: ArchGym
 
 ## English
 
-ArchGym is a learning app that helps you design cloud architectures from requirements.
+ArchGym is a learning app for practicing system design on the cloud: turn requirements into architecture diagrams.
 
 Place services into the empty spots of an architecture diagram so that it meets requirements such as "100,000 visits a day" or "keep data for 7 years". There are also questions where you find what is wrong with a design, and questions where you choose the design that meets the requirements. For each system, you practice in order: build it step by step, build it from a blank diagram, then investigate an outage.
 
