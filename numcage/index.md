@@ -15,7 +15,7 @@ A number puzzle: fill the grid so that each block adds up to its small number.
 
 - 4×4 なら 1〜4 の数字を、すべてのマスに入れます (7×7 まで)
 - どの行にも、どの列にも、同じ数字は 1 回だけです
-- 太い線で囲まれたブロックの数字を足すと、左上の小さな数字になります
+- 同じ色でつながったブロックの数字を足すと、左上の小さな数字になります
 
 答えは必ず 1 つに決まります。毎日 1 問の「今日の問題」、100 ステージ、好きな大きさと難しさを選べるフリープレイがあります。インターネットに接続していなくても遊べます (広告を除く)。アカウント登録は不要です。
 
@@ -43,7 +43,7 @@ A number puzzle: fill the grid so that each block adds up to its small number.
 
 ## English
 
-**NumCage** is an addition-only number puzzle. Fill the grid (4×4 up to 7×7) so that no number repeats in any row or column, and the numbers in each block outlined by thick lines add up to the small number in its top-left corner. Every puzzle has exactly one solution.
+**NumCage** is an addition-only number puzzle. Fill the grid (4×4 up to 7×7) so that no number repeats in any row or column, and the numbers in each block of connected same-colored cells add up to the small number in its top-left corner. Every puzzle has exactly one solution.
 
 - A daily puzzle (the same for everyone, switching at midnight in Japan time), 100 stages, and free play with your choice of size and difficulty
 - Works offline (except for ads). No account needed
