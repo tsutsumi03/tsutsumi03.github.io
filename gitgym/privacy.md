@@ -7,7 +7,7 @@ title: GitGym Privacy Policy
 
 # GitGym プライバシーポリシー
 
-最終更新日: 2026-11-26
+最終更新日: 2026-12-30
 
 GitGym (以下「本アプリ」) は、Git / GitHub のコマンドを練習するための学習アプリです。本アプリは、あなたの氏名・メールアドレスなどの個人情報を収集しません。ただし、無料で提供するために広告を表示しており、広告の配信にあたって Google が情報を取得することがあります (下記「広告について」)。
 
@@ -16,12 +16,22 @@ GitGym (以下「本アプリ」) は、Git / GitHub のコマンドを練習す
 
 - 氏名、メールアドレス、電話番号などの個人情報
 - 位置情報、連絡先、写真、マイク・カメラの情報
-- 利用状況の解析データ
 
 本アプリにはアカウントやログインの仕組みがありません。
 
 ## 端末内に保存する情報
-学習の進み具合 (クリアしたステージ、星の数、クイズの自己ベスト)、設定 (言語、外観)、広告を表示する頻度の管理に使う回数は、**あなたの端末の中だけ**に保存されます。これらは開発者にも広告の配信事業者にも送信されません。アプリを削除すると、これらの情報も削除されます。設定画面からスターをリセットすることもできます。
+学習の進み具合 (クリアしたステージ、星の数、クイズの自己ベスト)、設定 (言語、外観)、広告を表示する頻度の管理に使う回数は、**あなたの端末の中**に保存されます。保存した内容そのものが、開発者や広告の配信事業者に送信されることはありません (操作の記録については、下記「利用状況の解析について」のとおりです)。アプリを削除すると、これらの情報も削除されます。設定画面からスターをリセットすることもできます。
+
+## 利用状況の解析について
+本アプリは、改善のために PostHog (データは EU のサーバーに保存) を使い、次の情報を匿名で送ります。
+
+- 端末ごとのランダムな ID (広告 ID ではありません)
+- 操作の種類: アプリの起動、ステージの開始・クリア・中断 (ステージの番号、星の数、コマンドの回数、見たヒントの数)、GitGym Pro の購入画面の表示と購入の結果
+- 端末の情報: 機種、OS とアプリのバージョン、言語、GitGym Pro を購入済みかどうか
+
+入力したコマンドや画面の内容、氏名などの個人情報は送りません。IP アドレスは保存せず、地域の割り出しもしません。あなたを特定する用途や、他社のアプリ・サイトをまたいだ追跡には使いません。設定画面の「利用状況を送信する」でオフにできます。
+
+[PostHog による情報の取り扱い](https://posthog.com/privacy)
 
 ## 広告について
 本アプリは、Google AdMob を使って広告を表示します。広告の配信・効果の測定・不正の防止のために、Google は広告 ID (IDFA)、IP アドレス、端末の情報、広告 (動画を含む) の閲覧やタップの情報などを取得することがあります。取得された情報は Google のプライバシーポリシーに従って取り扱われます。開発者は、Google が取得した個人を特定できる情報にアクセスしません。
@@ -38,7 +48,7 @@ GitGym (以下「本アプリ」) は、Git / GitHub のコマンドを練習す
 [Apple による情報の取り扱い](https://www.apple.com/legal/privacy/)
 
 ## 外部への通信
-コマンドの練習は、すべて端末の中で行います。「GitHub」の画面や操作は、アプリ内で再現した練習用のもので、実際の GitHub とは接続しません。広告の配信のために Google と、GitGym Pro の購入・確認のために Apple の App Store と通信します。また、設定画面の「ご意見・不具合報告」「プライバシーポリシー」を押すと、端末のブラウザでそれぞれのページを開きます。
+コマンドの練習は、すべて端末の中で行います。「GitHub」の画面や操作は、アプリ内で再現した練習用のもので、実際の GitHub とは接続しません。利用状況の解析のために PostHog と、広告の配信のために Google と、GitGym Pro の購入・確認のために Apple の App Store と通信します。また、設定画面の「ご意見・不具合報告」「プライバシーポリシー」を押すと、端末のブラウザでそれぞれのページを開きます。
 
 ## 第三者への提供
 本アプリは、個人情報を収集しないため、第三者に提供することはありません。広告の配信事業者 (Google) が取得する情報は、上記「広告について」のとおりです。
@@ -55,7 +65,7 @@ GitGym (以下「本アプリ」) は、Git / GitHub のコマンドを練習す
 
 # GitGym Privacy Policy
 
-Last updated: 2026-11-26
+Last updated: 2026-12-30
 
 GitGym ("the app") is a learning app for practicing Git and GitHub commands. The app does not collect personal information such as your name or email address. However, to offer the app for free it shows ads, and Google may collect information to deliver them (see "About ads" below).
 
@@ -64,12 +74,22 @@ The app itself does **not collect or transmit** any of the following.
 
 - Personal information such as your name, email address, or phone number
 - Location, contacts, photos, or microphone / camera data
-- Usage analytics
 
 The app has no accounts and no sign-in.
 
 ## Information stored on your device
-Your progress (cleared stages, stars, best quiz scores), your settings (language, appearance), and a counter used to decide how often an ad is shown are stored **only on your device**. They are not sent to the developer or to any ad provider. Deleting the app deletes this information. You can also reset your stars from the settings screen.
+Your progress (cleared stages, stars, best quiz scores), your settings (language, appearance), and a counter used to decide how often an ad is shown are stored **on your device**. This stored data itself is not sent to the developer or to any ad provider (see "About usage analytics" below for what is recorded about your actions). Deleting the app deletes this information. You can also reset your stars from the settings screen.
+
+## About usage analytics
+To improve the app, we use PostHog (data is stored on servers in the EU) and send the following anonymously.
+
+- A random ID for your device (not the advertising identifier)
+- What you do in the app: app launches; starting, clearing, or leaving a stage (stage number, stars, number of commands, number of hints viewed); viewing the GitGym Pro purchase screen and the result of a purchase
+- Device information: model, OS and app versions, language, and whether you own GitGym Pro
+
+We do not send the commands you type, what is on your screen, or personal information such as your name. IP addresses are not stored and are not used to determine your location. This data is not used to identify you or to track you across other companies' apps or websites. You can turn it off with "Share usage data" on the settings screen.
+
+[How PostHog handles information](https://posthog.com/privacy)
 
 ## About ads
 The app shows ads using Google AdMob. To deliver ads, measure their performance, and prevent fraud, Google may collect your advertising identifier (IDFA), IP address, device information, and information about the ads (including video ads) you view or tap. Google handles this information under its own privacy policy. The developer does not have access to personally identifiable information that Google collects.
@@ -86,7 +106,7 @@ The app shows ads using Google AdMob. To deliver ads, measure their performance,
 [How Apple handles information](https://www.apple.com/legal/privacy/)
 
 ## Network communication
-Every command exercise runs on your device. The "GitHub" screens and actions are a simulation inside the app and do not connect to the real GitHub. The app communicates with Google to deliver ads, and with Apple's App Store to make and verify GitGym Pro purchases. The "Send feedback" and "Privacy policy" rows in the settings screen open the corresponding page in your device's browser.
+Every command exercise runs on your device. The "GitHub" screens and actions are a simulation inside the app and do not connect to the real GitHub. The app communicates with PostHog for usage analytics, with Google to deliver ads, and with Apple's App Store to make and verify GitGym Pro purchases. The "Send feedback" and "Privacy policy" rows in the settings screen open the corresponding page in your device's browser.
 
 ## Sharing with third parties
 Because the app does not collect personal information, it does not share it with third parties. The information that the ad provider (Google) collects is described in "About ads" above.
