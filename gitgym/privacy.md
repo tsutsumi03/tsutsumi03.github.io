@@ -26,7 +26,7 @@ GitGym (以下「本アプリ」) は、Git / GitHub のコマンドを練習す
 本アプリは、改善のために PostHog (データは EU のサーバーに保存) を使い、次の情報を匿名で送ります。
 
 - 端末ごとのランダムな ID (広告 ID ではありません)
-- 操作の種類: アプリの起動、ステージの開始・クリア・中断 (ステージの番号、星の数、コマンドの回数、見たヒントの数)、GitGym Pro の購入画面の表示と購入の結果
+- 操作の種類: アプリのインストール・更新・起動・バックグラウンドへの移行、ステージの開始・クリア・中断 (ステージの番号、星の数、コマンドの回数、見たヒントの数)、GitGym Pro の購入画面の表示と購入の結果
 - 端末の情報: 機種、OS とアプリのバージョン、言語、GitGym Pro を購入済みかどうか
 
 入力したコマンドや画面の内容、氏名などの個人情報は送りません。IP アドレスは保存せず、地域の割り出しもしません。あなたを特定する用途や、他社のアプリ・サイトをまたいだ追跡には使いません。設定画面の「利用状況を送信する」でオフにできます。
@@ -84,7 +84,7 @@ Your progress (cleared stages, stars, best quiz scores), your settings (language
 To improve the app, we use PostHog (data is stored on servers in the EU) and send the following anonymously.
 
 - A random ID for your device (not the advertising identifier)
-- What you do in the app: app launches; starting, clearing, or leaving a stage (stage number, stars, number of commands, number of hints viewed); viewing the GitGym Pro purchase screen and the result of a purchase
+- What you do in the app: installing, updating, opening, and leaving the app in the background; starting, clearing, or leaving a stage (stage number, stars, number of commands, number of hints viewed); viewing the GitGym Pro purchase screen and the result of a purchase
 - Device information: model, OS and app versions, language, and whether you own GitGym Pro
 
 We do not send the commands you type, what is on your screen, or personal information such as your name. IP addresses are not stored and are not used to determine your location. This data is not used to identify you or to track you across other companies' apps or websites. You can turn it off with "Share usage data" on the settings screen.
