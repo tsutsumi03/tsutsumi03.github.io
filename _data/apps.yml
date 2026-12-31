@@ -267,8 +267,8 @@
 - name: GitGym
   icon: /assets/icons/gitgym.png
   slug: gitgym
-  tint: "#4b4be0"
-  ink: "#ffffff"
+  tint: "#e3e3fc"
+  ink: "#1e1c5c"
   shots:
     - "ブランチのマージを練習するステージ"
     - "ステージの一覧"
