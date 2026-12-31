@@ -46,7 +46,8 @@
   kind: iOS アプリ
   category: ゲーム
   languages: [日本語, English]
-  store:
+  released: 2026-12-31
+  store: https://apps.apple.com/jp/app/build-boot-%E8%87%AA%E4%BD%9Cpc%E7%B5%84%E3%81%BF%E7%AB%8B%E3%81%A6-%E4%BF%AE%E7%90%86%E3%82%B2%E3%83%BC%E3%83%A0/id6852767577
   summary: 小さな PC 工房で、自作パソコンを組んで直すゲーム。相性も起動の順番も本物と同じルールで、映らない画面の原因を推理する。
   links:
     - label: 紹介・サポート
