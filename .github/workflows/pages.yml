@@ -5,7 +5,7 @@ on:
     branches: [main]
   pull_request:
   schedule:
-    - cron: "17 1 * * *" # 毎日 10:17 (日本時間)
+    - cron: "0 3 * * *" # 毎日 12:00 (日本時間)。GitHub の都合で、実際の開始は遅れることがある
   workflow_dispatch:
 
 permissions:
